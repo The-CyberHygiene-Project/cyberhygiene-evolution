@@ -35,6 +35,8 @@ This is a companion to:
 
 ```
 CyberHygiene_Evolution_2026-04-26.md     The current manuscript (Apr 2026)
+Historical_Context_The_CyberHygiene_Project.pdf   How the project began and why (history and background)
+Public_Why_Is_Cyber_So_Hard.pdf           Cyber for Small Business Handbook, Volume 1: why cyber compliance is hard for very small businesses
 incident-narratives/                     Operational incidents, redacted:
   2026-04-09_iCloud_Placeholder_Data_Loss.md   Near-loss recovery via OWC drive
   2026-04-14_Lockout_TM_Recovery.md            FIDO2 lockout + Time Machine recovery
